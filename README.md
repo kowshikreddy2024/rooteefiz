@@ -38,7 +38,7 @@ This project is configured for seamless deployment to Vercel.
 ### Step 2: Map GoDaddy Custom Domain
 Once your app is successfully deployed to Vercel:
 1. In your Vercel project dashboard, go to **Settings** > **Domains**.
-2. Enter the custom domain you purchased from GoDaddy (e.g., `yourdomain.com`) and click **Add**.
+2. Enter the custom domain you purchased from GoDaddy (`rooteefiz.com`) and click **Add**.
 3. Vercel will generate the DNS records you need to add to GoDaddy. Typically, these are an A Record and a CNAME Record.
 
 ### Step 3: Configure DNS in GoDaddy
