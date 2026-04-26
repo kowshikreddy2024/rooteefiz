@@ -1,15 +1,15 @@
 import { motion } from 'motion/react';
-import { 
-  Droplets, 
-  MapPin, 
-  Sparkles, 
-  TrendingUp, 
-  Wine, 
-  ArrowRight, 
-  Menu, 
-  X, 
-  Users, 
-  ShieldCheck, 
+import {
+  Droplets,
+  MapPin,
+  Sparkles,
+  TrendingUp,
+  Wine,
+  ArrowRight,
+  Menu,
+  X,
+  Users,
+  ShieldCheck,
   Coffee,
   Instagram,
   Facebook,
@@ -63,7 +63,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {isMenuOpen && (
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           className="md:hidden absolute top-full left-0 right-0 border-t border-root-brown/10 px-4 py-6 flex flex-col gap-4 shadow-2xl z-50"
@@ -179,18 +179,18 @@ const AboutSection = () => {
           >
             <div className="grid grid-cols-2 gap-3 sm:gap-4">
               <div className="rounded-[24px] sm:rounded-[40px] overflow-hidden shadow-lg aspect-[3/4]">
-                <img 
-                  src="https://picsum.photos/seed/herb/600/800" 
-                  alt="Natural Roots" 
+                <img
+                  src="https://picsum.photos/seed/herb/600/800"
+                  alt="Natural Roots"
                   className="w-full h-full object-cover"
                   referrerPolicy="no-referrer"
                 />
               </div>
               <div className="pt-8 sm:pt-12">
                 <div className="rounded-[24px] sm:rounded-[40px] overflow-hidden shadow-lg aspect-[3/4]">
-                  <img 
-                    src="https://picsum.photos/seed/refresh/600/800" 
-                    alt="Refreshing Glass" 
+                  <img
+                    src="https://picsum.photos/seed/refresh/600/800"
+                    alt="Refreshing Glass"
                     className="w-full h-full object-cover"
                     referrerPolicy="no-referrer"
                   />
@@ -316,9 +316,9 @@ const Occasions = () => {
               className="group bg-bg rounded-[28px] sm:rounded-[40px] overflow-hidden border border-root-brown/5 transition-all"
             >
               <div className="h-44 sm:h-56 overflow-hidden">
-                <img 
-                  src={ctx.img} 
-                  alt={ctx.title} 
+                <img
+                  src={ctx.img}
+                  alt={ctx.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   referrerPolicy="no-referrer"
                 />
@@ -344,18 +344,18 @@ const RetailerSection = () => {
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black mb-6 md:mb-8 leading-[0.9] tracking-tighter">Let's stock your shelves with legacy.</h2>
           <p className="text-base sm:text-xl mb-8 md:mb-12 font-medium opacity-80 max-w-md">Join 500+ retailers stocking the fastest-growing root soda in Tier 1 cities. High repeat potential and impulsive-friendly price points.</p>
           <div className="space-y-4 mb-4">
-             {[
-               "High Profit Margins",
-               "Mass-Market Pricing",
-               "Traditional Root Heritage"
-             ].map((text, i) => (
-               <div key={i} className="flex items-center gap-3">
-                 <div className="w-5 h-5 shrink-0 bg-root-brown rounded-full flex items-center justify-center">
-                   <ShieldCheck className="text-white w-3 h-3" />
-                 </div>
-                 <span className="font-black text-sm uppercase tracking-widest">{text}</span>
-               </div>
-             ))}
+            {[
+              "High Profit Margins",
+              "Mass-Market Pricing",
+              "Traditional Root Heritage"
+            ].map((text, i) => (
+              <div key={i} className="flex items-center gap-3">
+                <div className="w-5 h-5 shrink-0 bg-root-brown rounded-full flex items-center justify-center">
+                  <ShieldCheck className="text-white w-3 h-3" />
+                </div>
+                <span className="font-black text-sm uppercase tracking-widest">{text}</span>
+              </div>
+            ))}
           </div>
         </div>
         <div className="bg-white p-6 sm:p-8 md:p-12 rounded-[28px] sm:rounded-[40px] shadow-2xl text-text">
@@ -364,7 +364,7 @@ const RetailerSection = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="space-y-2">
                 <label className="text-[10px] font-black uppercase tracking-widest opacity-40">Name</label>
-                <input type="text" className="w-full p-3 sm:p-4 bg-bg rounded-2xl outline-none focus:ring-2 ring-amber border-none text-sm" placeholder="John Doe" />
+                <input type="text" className="w-full p-3 sm:p-4 bg-bg rounded-2xl outline-none focus:ring-2 ring-amber border-none text-sm" placeholder="Ramesh" />
               </div>
               <div className="space-y-2">
                 <label className="text-[10px] font-black uppercase tracking-widest opacity-40">Business</label>
@@ -373,7 +373,7 @@ const RetailerSection = () => {
             </div>
             <div className="space-y-2">
               <label className="text-[10px] font-black uppercase tracking-widest opacity-40">Email / Phone</label>
-              <input type="text" className="w-full p-3 sm:p-4 bg-bg rounded-2xl outline-none focus:ring-2 ring-amber border-none text-sm" placeholder="contact@business.com" />
+              <input type="text" className="w-full p-3 sm:p-4 bg-bg rounded-2xl outline-none focus:ring-2 ring-amber border-none text-sm" placeholder="care@rooteefiz.com" />
             </div>
             <button className="w-full py-4 sm:py-5 bg-root-brown text-white font-black uppercase tracking-[0.2em] text-sm rounded-2xl mt-4 hover:bg-amber transition-all shadow-xl shadow-root-brown/20">Submit Request</button>
           </form>
@@ -393,7 +393,7 @@ const Footer = () => {
             <span className="text-2xl sm:text-3xl font-black tracking-tighter text-root-brown uppercase italic">RooteeFiz</span>
           </div>
           <p className="text-sm text-text/60 max-w-sm font-medium leading-relaxed">
-            The traditional Indian coolant reimagined for the modern palate. Bold, bubbly, and perfectly balanced. 
+            The traditional Indian coolant reimagined for the modern palate. Bold, bubbly, and perfectly balanced.
             <br />© 2026 RooteeFiz Refreshments Pvt Ltd.
           </p>
           <div className="flex gap-3 sm:gap-4">
@@ -422,7 +422,7 @@ const Footer = () => {
           </div>
           <div className="space-y-4 col-span-2 sm:col-span-1">
             <span className="text-[10px] font-black uppercase tracking-widest text-text/40">Connect</span>
-            <a href="mailto:hello@rooteefiz.com" className="block text-base sm:text-lg font-black text-root-brown hover:text-amber transition-colors break-all">hello@rooteefiz.com</a>
+            <a href="mailto:care@rooteefiz.com" className="block text-base sm:text-lg font-black text-root-brown hover:text-amber transition-colors break-all">care@rooteefiz.com</a>
           </div>
         </div>
       </div>
