@@ -1,6 +1,7 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
+<<<<<<< HEAD
 import {defineConfig, loadEnv} from 'vite';
 
 export default defineConfig(({mode}) => {
@@ -21,4 +22,16 @@ export default defineConfig(({mode}) => {
       hmr: process.env.DISABLE_HMR !== 'true',
     },
   };
+=======
+import { defineConfig, loadEnv } from 'vite';
+
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+  base: '/', // 👈 important
+  resolve: {
+    alias: {
+      '@': path.resolve(__dirname, '.'),
+    },
+  },
+>>>>>>> 14c7abed4e3b8d4719b1d628b65f0992a637560c
 });

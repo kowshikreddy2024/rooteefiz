@@ -14,8 +14,29 @@
 }
 
 @layer base {
+<<<<<<< HEAD
   body {
     @apply bg-bg text-text font-sans antialiased;
+=======
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+>>>>>>> 14c7abed4e3b8d4719b1d628b65f0992a637560c
   }
 }
 
